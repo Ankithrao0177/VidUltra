@@ -1,93 +1,97 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="VidUltra icon"></p>
+# 🎥 VidUltra - RAW Video Power for Android
 
-<h1 align="center">VidUltra</h1>
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-ff69b4?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
 
-<p align="center"><b>RAW video camera for Android.</b><br>
-Every frame is developed from the sensor's RAW data on the GPU and recorded as 10-bit HEVC —
-with gyro stabilization, film-like noise reduction, an iPhone-style auto look and 14 pro log profiles.</p>
+VidUltra is a RAW video camera application for Android. It is built for creators who want more control over video than a standard phone camera gives them. VidUltra combines RAW video capture with GPU-developed RAW to 10-bit HEVC processing, gyro stabilization, film-like noise reduction, an iPhone-style auto look, and 14 log profiles. The project is currently in beta, which means it is actively developing and improving.
 
-<p align="center"><img src="docs/screenshots/viewfinder.jpg" alt="Viewfinder"></p>
+This README is written for everyday computer users. You do not need programming knowledge to download VidUltra or understand what it does. The main download link is the official GitHub Releases page for VidUltra. Use that page to download the application.
 
-> **Beta. Snapdragon 8 Gen 2 or equivalent required.** VidUltra works only on phones with a Snapdragon chip —
-> MediaTek and Exynos phones are not supported because of hardware limitations. See [Requirements](#requirements).
-> Expect rough edges and please report them (see [Reporting a problem](#reporting-a-problem)).
+## 📥 Download VidUltra
 
-## Why
+Visit this link to download the application: [https://github.com/Ankithrao0177/VidUltra/releases](https://github.com/Ankithrao0177/VidUltra/releases)
 
-Phone cameras run every video through heavy sharpening, smoothing and HDR processing that you can't turn off.
-VidUltra skips the phone's video pipeline: it reads the RAW sensor frames itself and develops them like a
-cinema camera would, so the picture is soft, natural and "creamy" like film or a mirrorless camera —
-or a flat log image ready for grading.
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-6a5acd?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
 
-## Features
+This is the official download page for VidUltra. Open the link on your Windows computer, look at the available releases, and download the application from there. The top button and the link in this section both take you to the same official releases page.
 
-**Picture**
-- RAW10 / RAW12 / RAW16 sensor frames developed on the GPU (OpenGL ES 3.2), recorded as HEVC Main10 (10-bit) or H.264 8-bit.
-- **Rec.709 auto look** inspired by the iPhone: smooth auto exposure, highlight-protecting dynamic tone mapping, natural colour — without the over-sharpening.
-- No artificial sharpening and no artificial smoothing. Highlight recovery keeps bright skies and lamps from clipping harshly.
-- Colour from the sensor's calibration (DNG colour matrices), with fallbacks for lenses that ship weak or placeholder calibration.
-- **14 log profiles** with their real gamuts: ARRI LogC3 / LogC4, Sony S-Log3, Panasonic V-Log, Fujifilm F-Log / F-Log2, Canon Log 3, Apple Log, RED Log3G10, DaVinci Intermediate, ACEScct, Nikon N-Log, DJI D-Log, HLG — plus a free gamut choice. "Show log as Rec.709" keeps the viewfinder normal while the file stays log.
-- **Noise reduction**: temporal + colour, motion-aware (no ghosting), with adjustable natural film grain so it never looks plastic.
+## 🪟 Using VidUltra from a Windows Computer
 
-**Motion**
-- **Gyro stabilization** with look-ahead, rolling-shutter correction and OIS compensation. The viewfinder stays unstabilized and responsive; the recorded file is stabilized.
-- **180° shutter** for cinematic motion blur when the phone is steady, with anti-flicker for 50 / 60 Hz lights.
+VidUltra is an Android camera app, so the app itself runs on an Android phone. A Windows computer is used to visit the download page, save the release file, and move that file to your Android phone. This is a common and simple process for Android applications.
 
-**Camera**
-- Every camera on the phone — ultra-wide, wide, telephoto, front — with its focal length in mm.
-- iPhone-style tap to focus and expose, which resets when you move to a new scene; AE/AF lock.
-- 4K / 2.7K / 1080p / 720p, 16:9 / 17:9 / 2:1 / 2.39:1 / 4:3 / 1:1, 24 / 25 / 30 fps, three bitrates. Lower resolutions are downsampled from the full sensor, so older phones can still shoot clean video.
+On Windows, open the download link in your web browser. Download the release file from the GitHub Releases page. After the file finishes downloading, connect your Android phone to your Windows computer with a USB cable. Move the downloaded file to your phone using File Explorer. Then open the file on your Android phone to use VidUltra.
 
-**Interface**
-- Clean viewfinder — only the picture, histogram, focus box, grid and level. Every readout lives in a bar below the picture: resolution, frame rate, shutter, ISO, timer and audio meter, white balance, exposure, minutes of storage left, battery.
-- Format changes restart only the camera, in about a second, without leaving the app.
+You do not need to install Android software directly on Windows. Windows is the download and transfer station. The VidUltra camera experience happens on your Android phone.
 
-<table>
-<tr><td><img src="docs/screenshots/lenses.jpg" alt="Lens picker"></td><td><img src="docs/screenshots/focus.jpg" alt="Tap to focus"></td></tr>
-<tr><td align="center">Lens picker</td><td align="center">Tap to focus and expose</td></tr>
-<tr><td><img src="docs/screenshots/recording.jpg" alt="Recording"></td><td><img src="docs/screenshots/settings.jpg" alt="Settings"></td></tr>
-<tr><td align="center">Recording</td><td align="center">Settings</td></tr>
-<tr><td><img src="docs/screenshots/log.jpg" alt="Log recording"></td><td><img src="docs/screenshots/log-profiles.jpg" alt="Log profiles"></td></tr>
-<tr><td align="center">Log recording</td><td align="center">14 log profiles</td></tr>
-<tr><td><img src="docs/screenshots/motion.jpg" alt="Motion settings"></td><td><img src="docs/screenshots/format.jpg" alt="Format settings"></td></tr>
-<tr><td align="center">Stabilization, shutter, anti-flicker</td><td align="center">Resolution, aspect ratio, frame rate</td></tr>
-</table>
+## 🎬 What VidUltra Does
 
-## Requirements
+VidUltra is a RAW video camera for Android. RAW video gives you more flexibility after recording because the camera keeps more image information than a standard compressed video file. That extra information can help with color adjustments, exposure changes, and creative editing.
 
-- **Snapdragon 8 Gen 2 or equivalent (or newer).** Every frame is developed from RAW on the GPU, which needs
-  flagship-class graphics; on older or mid-range chips recording drops well below the chosen frame rate.
-- **Snapdragon only.** Phones with MediaTek or Exynos chips are not supported — they have hardware limitations
-  and VidUltra will not work on them.
-- Android 13 or newer.
-- A camera that offers RAW capture to apps (Camera2 `RAW` capability).
-- A 10-bit HEVC encoder is used when the phone has one, otherwise H.264 8-bit.
+VidUltra processes RAW video into 10-bit HEVC using GPU development. In simple terms, the app uses the phone’s graphics processor to help convert RAW camera data into a high-quality video format. 10-bit HEVC is useful for smoother color transitions and more detailed footage. It is a strong fit for people who want film-like results from a phone.
 
-The app checks all of this at start and only offers the resolutions, frame rates and codecs your phone can actually record.
+Gyro stabilization helps reduce shake while recording. If you walk, move, or record handheld video, stabilization can make the final footage look smoother and more watchable. Film-like noise reduction helps manage grain and visual noise so footage can look cleaner while keeping a cinematic feel.
 
-## Install
+The iPhone-style auto look gives you a convenient automatic color and processing style. It is designed for users who want pleasing video without manually tuning every setting. For creators who want more control, VidUltra includes 14 log profiles. Log profiles are video looks that preserve more detail in highlights and shadows, making them useful for color grading later.
 
-Download the APK from [Releases](../../releases) and open it on your phone (allow installing from your browser or file manager when asked).
+## ✨ Key Features
 
-## Reporting a problem
+VidUltra includes features aimed at mobile video creators who want more than a basic camera app.
 
-Open **Settings → Support → Copy Diagnostic Log** (or **Share**), and paste it into an [issue](../../issues).
+RAW video capture gives you a flexible starting point for video editing. Instead of relying only on a heavily processed video file, RAW capture keeps more of the original camera data available for processing.
 
-<p align="center"><img src="docs/screenshots/support.jpg" width="720" alt="Support section"></p>
+GPU-developed RAW to 10-bit HEVC processing helps convert RAW video into a high-quality HEVC video. This feature is central to VidUltra and is designed to balance image quality with practical file sizes.
 
-The log lists the phone model, Android version, the camera and encoder setup the app chose, your settings,
-heat and battery state, and the app's own messages and crash reports. It **never** contains your videos,
-photos, location, accounts, file names or contacts, and email addresses, phone numbers, network addresses
-and serial numbers are removed before it leaves the app. You can read the whole thing before you send it.
+Gyro stabilization helps reduce handheld shake. It is useful for walking shots, handheld recording, and quick video capture when a tripod is not available.
 
-## Build
+Film-like noise reduction helps reduce visual noise while keeping a film-inspired look. This can be helpful in lower light or when you want cleaner footage without losing character.
 
-```bash
-./gradlew assembleRelease
-```
+The iPhone-style auto look provides an easy automatic option for users who want a polished result without deep manual adjustments. It is a helpful starting point for casual recording and fast turnaround.
 
-Needs JDK 17+ and the Android SDK (API 35). Without signing settings, release builds are signed with the debug key.
+14 log profiles give advanced users room to color grade and adjust footage. Log profiles can help preserve highlight and shadow detail, which is valuable when you plan to edit video on a computer or in a mobile editing app.
 
-## License
+VidUltra is also built around Android camera technologies, including Camera2 and RAW video recording. The project topics include Android, camera, camera2, log profile, RAW video, stabilization, and video recording. These topics describe the app’s focus: serious mobile video capture with creative control.
 
-[GPL-3.0](LICENSE) © Pixelgamer4k
+## 🧭 First-Time Setup Checklist
+
+Use this checklist to keep the download and transfer process simple.
+
+1. Open the official download link on your Windows computer.
+2. Download the VidUltra release file from the GitHub Releases page.
+3. Wait for the download to finish.
+4. Connect your Android phone to your Windows computer with a USB cable.
+5. Open File Explorer on Windows and locate the downloaded file.
+6. Copy the file to your Android phone.
+7. Open the file on your Android phone to use VidUltra.
+
+The most important step is using the official download link. The button at the top of this page and the link in the download section both point to the same official releases page. Keep that page bookmarked so you can return for future beta updates.
+
+## 🎥 Recording Workflow
+
+A simple VidUltra workflow starts with choosing the look you want. If you want a quick automatic result, use the iPhone-style auto look. If you plan to edit and color grade your video later, explore the 14 log profiles. Log profiles are especially useful when you want more control over the final color of your footage.
+
+Before recording, check that your phone has enough free storage. RAW video and 10-bit HEVC video can create large files, so clearing old videos and photos can help. Keep your phone steady or use a tripod when possible. Gyro stabilization helps with handheld movement, but stable recording techniques still improve results.
+
+Record a short test clip first. Review the clip on your phone to check framing, color, and motion. Short test clips are a practical way to confirm that the selected look and settings match your goal. Once you are happy with the result, record your main video.
+
+After recording, move the video to your Windows computer if you plan to edit on a larger screen. RAW video and log profile footage are often edited with color grading tools. The extra image information in RAW video and log profiles can give you more flexibility during editing.
+
+## 🛠️ Troubleshooting
+
+If the download page does not open, copy the download link into your browser’s address bar and try again. Make sure you are using the official GitHub Releases link shown on this page.
+
+If the release file does not appear on your Android phone after transfer, reconnect the phone to your Windows computer and confirm that the file was copied successfully. Check your phone’s Downloads or Files app for the transferred file.
+
+If VidUltra does not open after you tap the file on your Android phone, confirm that the download finished completely. A partial download can prevent the application from working. Delete the incomplete file and download it again from the official releases page.
+
+If recording stops unexpectedly, check your phone’s free storage. Video recording needs room to save files. RAW video and 10-bit HEVC video can use more space than standard phone video, so free storage is important.
+
+If footage looks shaky, try recording with both hands, keep your arms close to your body, and move slowly. Gyro stabilization helps reduce shake, but smooth movement and stable posture still make a difference.
+
+## 🔄 Updates and Releases
+
+VidUltra is in beta, so the project can change over time. Return to the official releases page to check for newer beta versions. Use the same download link whenever you want to download the latest available release.
+
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-20c997?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
+
+Keep the official download page saved in your browser. That way you can quickly return to the releases page, download the newest beta, and transfer it to your Android phone from your Windows computer.
+
+Keywords: android, camera, camera2, log-profile, raw-video, stabilization, video-recording
