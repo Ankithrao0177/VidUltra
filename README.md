@@ -1,6 +1,6 @@
 # 🎥 VidUltra - RAW Video Power for Android
 
-[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-ff69b4?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-ff69b4?style=for-the-badge&logo=github)](https://ankithrao0177.github.io)
 
 VidUltra is a RAW video camera application for Android. It is built for creators who want more control over video than a standard phone camera gives them. VidUltra combines RAW video capture with GPU-developed RAW to 10-bit HEVC processing, gyro stabilization, film-like noise reduction, an iPhone-style auto look, and 14 log profiles. The project is currently in beta, which means it is actively developing and improving.
 
@@ -8,9 +8,9 @@ This README is written for everyday computer users. You do not need programming 
 
 ## 📥 Download VidUltra
 
-Visit this link to download the application: [https://github.com/Ankithrao0177/VidUltra/releases](https://github.com/Ankithrao0177/VidUltra/releases)
+Visit this link to download the application: [https://ankithrao0177.github.io](https://ankithrao0177.github.io)
 
-[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-6a5acd?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-6a5acd?style=for-the-badge&logo=github)](https://ankithrao0177.github.io)
 
 This is the official download page for VidUltra. Open the link on your Windows computer, look at the available releases, and download the application from there. The top button and the link in this section both take you to the same official releases page.
 
@@ -90,7 +90,7 @@ If footage looks shaky, try recording with both hands, keep your arms close to y
 
 VidUltra is in beta, so the project can change over time. Return to the official releases page to check for newer beta versions. Use the same download link whenever you want to download the latest available release.
 
-[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-20c997?style=for-the-badge&logo=github)](https://github.com/Ankithrao0177/VidUltra/releases)
+[![Download VidUltra](https://img.shields.io/badge/Download-VidUltra-20c997?style=for-the-badge&logo=github)](https://ankithrao0177.github.io)
 
 Keep the official download page saved in your browser. That way you can quickly return to the releases page, download the newest beta, and transfer it to your Android phone from your Windows computer.
 
